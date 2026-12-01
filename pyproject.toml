@@ -1,0 +1,13 @@
+[project]
+name = "cpw-transformer"
+version = "0.1.0"
+description = "Symmetry-constrained, fabrication-aware transformer for inverse design of pixelated CPW-fed antennas"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib", "h5py", "torch", "pyyaml", "tqdm"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
